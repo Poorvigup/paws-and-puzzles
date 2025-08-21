@@ -13,20 +13,11 @@ A delightful Flutter-based mobile game that combines a collection of brain-teasi
 
 ---
 
-## 📸 Demo
-
-*(This is the most critical part! A short video or GIF)*
-
-![Paws and Puzzles Demo GIF](link_to_your_gif_goes_here.gif)
-
----
-
 ## 🛠️ Tech Stack
 
 *   **Framework:** Flutter
 *   **Language:** Dart
 *   **Animation:** Rive
-*   **State Management:** Provider / BLoC *(Choose what you used)*
 
 ---
 
